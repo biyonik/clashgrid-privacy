@@ -1,0 +1,454 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Clash Grid — Privacy Policy</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,700;12..96,800&family=Sora:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --cream: #FFF8F0;
+            --cream-mid: #FFF2E6;
+            --cream-deep: #FFE8D6;
+            --brown-primary: #4E342E;
+            --brown-secondary: #8D6E63;
+            --brown-tertiary: #BCAAA4;
+            --brown-ghost: rgba(78, 52, 46, 0.06);
+            --divider: #E8DDD4;
+            --warm-1: #FFD97D;
+            --warm-3: #FF9636;
+            --warm-5: #F4511E;
+            --cool-3: #26C6DA;
+            --card-bg: rgba(255, 255, 255, 0.7);
+            --card-border: rgba(78, 52, 46, 0.08);
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Sora', sans-serif;
+            background: linear-gradient(180deg, var(--cream) 0%, var(--cream-mid) 40%, var(--cream-deep) 100%);
+            color: var(--brown-primary);
+            min-height: 100vh;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        .noise {
+            position: fixed;
+            inset: 0;
+            pointer-events: none;
+            opacity: 0.015;
+            background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+            z-index: 0;
+        }
+
+        .wrapper {
+            position: relative;
+            z-index: 1;
+            max-width: 720px;
+            margin: 0 auto;
+            padding: 0 24px;
+        }
+
+        /* ── Header ── */
+        header {
+            padding: 60px 0 48px;
+            text-align: center;
+        }
+
+        .logo-tiles {
+            display: flex;
+            justify-content: center;
+            gap: 5px;
+            margin-bottom: 24px;
+        }
+
+        .mini-tile {
+            width: 32px;
+            height: 32px;
+            border-radius: 7px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-family: 'Sora', sans-serif;
+            font-weight: 800;
+            font-size: 15px;
+            box-shadow: 0 2px 6px rgba(0,0,0,0.08), inset 0 1px 3px rgba(255,255,255,0.25);
+        }
+
+        .logo-text {
+            font-family: 'Bricolage Grotesque', sans-serif;
+            font-weight: 800;
+            letter-spacing: -0.03em;
+            line-height: 1;
+        }
+
+        .logo-clash {
+            font-size: 38px;
+            color: var(--brown-primary);
+        }
+
+        .logo-grid {
+            font-size: 38px;
+            background: linear-gradient(135deg, var(--warm-3), var(--warm-5));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            margin-top: -2px;
+        }
+
+        .page-title {
+            font-family: 'Sora', sans-serif;
+            font-weight: 600;
+            font-size: 14px;
+            color: var(--brown-secondary);
+            margin-top: 20px;
+            letter-spacing: 0.04em;
+            text-transform: uppercase;
+        }
+
+        .effective-date {
+            font-size: 13px;
+            color: var(--brown-tertiary);
+            margin-top: 8px;
+        }
+
+        /* ── Content ── */
+        main {
+            padding-bottom: 80px;
+        }
+
+        .section {
+            background: var(--card-bg);
+            border: 1.5px solid var(--card-border);
+            border-radius: 20px;
+            padding: 28px 24px;
+            margin-bottom: 12px;
+            backdrop-filter: blur(8px);
+            -webkit-backdrop-filter: blur(8px);
+            animation: fadeUp 0.5s ease both;
+        }
+
+        .section:nth-child(1) { animation-delay: 0.05s; }
+        .section:nth-child(2) { animation-delay: 0.1s; }
+        .section:nth-child(3) { animation-delay: 0.15s; }
+        .section:nth-child(4) { animation-delay: 0.2s; }
+        .section:nth-child(5) { animation-delay: 0.25s; }
+        .section:nth-child(6) { animation-delay: 0.3s; }
+        .section:nth-child(7) { animation-delay: 0.35s; }
+        .section:nth-child(8) { animation-delay: 0.4s; }
+        .section:nth-child(9) { animation-delay: 0.45s; }
+
+        @keyframes fadeUp {
+            from {
+                opacity: 0;
+                transform: translateY(16px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .section-number {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            width: 28px;
+            height: 28px;
+            border-radius: 8px;
+            font-family: 'Sora', sans-serif;
+            font-weight: 800;
+            font-size: 13px;
+            margin-right: 10px;
+            flex-shrink: 0;
+        }
+
+        .section-header {
+            display: flex;
+            align-items: center;
+            margin-bottom: 14px;
+        }
+
+        .section h2 {
+            font-family: 'Bricolage Grotesque', sans-serif;
+            font-weight: 700;
+            font-size: 18px;
+            color: var(--brown-primary);
+            letter-spacing: -0.01em;
+        }
+
+        .section p {
+            font-size: 14px;
+            line-height: 1.7;
+            color: var(--brown-secondary);
+            margin-bottom: 10px;
+        }
+
+        .section p:last-child {
+            margin-bottom: 0;
+        }
+
+        .highlight-box {
+            background: rgba(78, 52, 46, 0.03);
+            border-radius: 12px;
+            padding: 14px 18px;
+            margin: 12px 0;
+            border-left: 3px solid var(--warm-3);
+        }
+
+        .highlight-box p {
+            font-size: 13px;
+            font-weight: 500;
+            color: var(--brown-primary);
+            margin-bottom: 0;
+        }
+
+        .data-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 8px;
+            margin: 12px 0;
+        }
+
+        .data-item {
+            background: rgba(78, 52, 46, 0.03);
+            border-radius: 10px;
+            padding: 12px 14px;
+            text-align: center;
+        }
+
+        .data-item .icon {
+            font-size: 20px;
+            margin-bottom: 4px;
+        }
+
+        .data-item .label {
+            font-size: 12px;
+            font-weight: 600;
+            color: var(--brown-primary);
+        }
+
+        .data-item .sublabel {
+            font-size: 10px;
+            color: var(--brown-tertiary);
+            margin-top: 2px;
+        }
+
+        .inline-list {
+            margin: 10px 0;
+        }
+
+        .inline-list span {
+            display: inline-block;
+            background: rgba(78, 52, 46, 0.04);
+            border: 1px solid rgba(78, 52, 46, 0.06);
+            border-radius: 8px;
+            padding: 5px 12px;
+            font-size: 12px;
+            font-weight: 500;
+            color: var(--brown-secondary);
+            margin: 3px 3px 3px 0;
+        }
+
+        /* ── Footer ── */
+        footer {
+            text-align: center;
+            padding: 32px 0 48px;
+            border-top: 1px solid var(--divider);
+        }
+
+        footer p {
+            font-size: 12px;
+            color: var(--brown-tertiary);
+            line-height: 1.8;
+        }
+
+        footer a {
+            color: var(--brown-secondary);
+            text-decoration: none;
+            font-weight: 600;
+            border-bottom: 1px solid var(--divider);
+            transition: border-color 0.15s ease;
+        }
+
+        footer a:hover {
+            border-color: var(--brown-secondary);
+        }
+
+        /* ── Responsive ── */
+        @media (max-width: 480px) {
+            .wrapper { padding: 0 16px; }
+            header { padding: 40px 0 32px; }
+            .logo-clash, .logo-grid { font-size: 32px; }
+            .section { padding: 22px 18px; border-radius: 16px; }
+            .section h2 { font-size: 16px; }
+            .data-grid { grid-template-columns: 1fr; }
+        }
+    </style>
+</head>
+<body>
+    <div class="noise"></div>
+
+    <div class="wrapper">
+        <header>
+            <div class="logo-tiles">
+                <div class="mini-tile" style="background:#FFD97D; color:#4E342E;">3</div>
+                <div class="mini-tile" style="background:#4DD0E1; color:#1a2a3a;">1</div>
+                <div class="mini-tile" style="background:#FF9636; color:#fff;">5</div>
+                <div class="mini-tile" style="background:#00ACC1; color:#fff;">4</div>
+                <div class="mini-tile" style="background:#F4511E; color:#fff;">7</div>
+            </div>
+            <div class="logo-text logo-clash">CLASH</div>
+            <div class="logo-text logo-grid">GRID</div>
+            <div class="page-title">Privacy Policy</div>
+            <div class="effective-date">Effective date: March 24, 2026</div>
+        </header>
+
+        <main>
+            <!-- 1 -->
+            <div class="section">
+                <div class="section-header">
+                    <div class="section-number" style="background:#FFD97D33; color:#FF9636;">1</div>
+                    <h2>Overview</h2>
+                </div>
+                <p>Clash Grid is a tactical merge-duel puzzle game developed and published by Ahmet ALTUN ("we", "us", "our"). This privacy policy explains how we handle information when you use our game.</p>
+                <div class="highlight-box">
+                    <p>Clash Grid is designed as an offline-first game. We do not require account creation, login, or any personal information to play.</p>
+                </div>
+            </div>
+
+            <!-- 2 -->
+            <div class="section">
+                <div class="section-header">
+                    <div class="section-number" style="background:#FFB54733; color:#FFB547;">2</div>
+                    <h2>Information We Collect</h2>
+                </div>
+                <p>Clash Grid does not collect, store, or transmit any personally identifiable information (PII). We do not ask for your name, email address, phone number, location, or any other personal data.</p>
+
+                <div class="data-grid">
+                    <div class="data-item">
+                        <div class="icon">🚫</div>
+                        <div class="label">No Account Required</div>
+                        <div class="sublabel">No login, no signup</div>
+                    </div>
+                    <div class="data-item">
+                        <div class="icon">📵</div>
+                        <div class="label">No Personal Data</div>
+                        <div class="sublabel">No name, email, phone</div>
+                    </div>
+                    <div class="data-item">
+                        <div class="icon">📍</div>
+                        <div class="label">No Location</div>
+                        <div class="sublabel">GPS never accessed</div>
+                    </div>
+                    <div class="data-item">
+                        <div class="icon">🔒</div>
+                        <div class="label">Local Storage Only</div>
+                        <div class="sublabel">All data stays on device</div>
+                    </div>
+                </div>
+
+                <p>All game progress, statistics, and settings are stored locally on your device using encrypted storage (AES-256). This data never leaves your device.</p>
+            </div>
+
+            <!-- 3 -->
+            <div class="section">
+                <div class="section-header">
+                    <div class="section-number" style="background:#FF963633; color:#FF9636;">3</div>
+                    <h2>Third-Party Services</h2>
+                </div>
+                <p>Clash Grid uses the following third-party services, which may collect certain non-personal data according to their own privacy policies:</p>
+
+                <p><strong>Google AdMob</strong> — We display rewarded video advertisements and occasional interstitial ads. AdMob may collect device identifiers and ad interaction data to serve relevant ads. You can control ad personalization through your device settings.</p>
+
+                <p><strong>Google Firebase Analytics</strong> — We use Firebase Analytics (Spark plan) to understand general usage patterns such as which game modes are played most frequently. Firebase Analytics may collect device information, app usage data, and anonymous identifiers. No personally identifiable information is collected.</p>
+
+                <div class="inline-list">
+                    <span>AdMob Privacy → <a href="https://policies.google.com/privacy" target="_blank" rel="noopener" style="color:inherit;border:none;font-weight:600;">Google Privacy</a></span>
+                    <span>Firebase → <a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener" style="color:inherit;border:none;font-weight:600;">Firebase Privacy</a></span>
+                </div>
+            </div>
+
+            <!-- 4 -->
+            <div class="section">
+                <div class="section-header">
+                    <div class="section-number" style="background:#FF704333; color:#FF7043;">4</div>
+                    <h2>Advertising</h2>
+                </div>
+                <p>Clash Grid shows advertisements through Google AdMob. Our advertising approach follows these principles:</p>
+                <p>Rewarded video ads are opt-in — you choose to watch them in exchange for in-game benefits such as a rematch opportunity or previewing the opponent's next tile. Interstitial ads are shown only after multiple consecutive matches within a single session, limited to a maximum of one per session. No banner ads, popup ads, or overlay ads are ever displayed.</p>
+                <p>We do not serve ads to users during their first three days of using the game.</p>
+            </div>
+
+            <!-- 5 -->
+            <div class="section">
+                <div class="section-header">
+                    <div class="section-number" style="background:#F4511E33; color:#F4511E;">5</div>
+                    <h2>Children's Privacy</h2>
+                </div>
+                <p>Clash Grid is rated for ages 3+ and is suitable for all ages. We do not knowingly collect personal information from children. Since our game does not collect any personal data from any user, no special provisions for children's data are necessary.</p>
+                <p>Ad content served by AdMob follows Google's policies regarding child-directed content and ad personalization settings.</p>
+            </div>
+
+            <!-- 6 -->
+            <div class="section">
+                <div class="section-header">
+                    <div class="section-number" style="background:#26C6DA33; color:#00ACC1;">6</div>
+                    <h2>Data Security</h2>
+                </div>
+                <p>All game data (progress, statistics, scores, preferences) is stored exclusively on your device. We use AES-256 encryption for sensitive game data such as scores and progression to prevent tampering.</p>
+                <p>Since no data is transmitted to our servers, there is no risk of server-side data breaches affecting your information.</p>
+            </div>
+
+            <!-- 7 -->
+            <div class="section">
+                <div class="section-header">
+                    <div class="section-number" style="background:#00ACC133; color:#00838F;">7</div>
+                    <h2>Data Deletion</h2>
+                </div>
+                <p>Since all data is stored locally on your device, you can delete all game data at any time by uninstalling Clash Grid from your device. No residual data remains on any external server after uninstallation.</p>
+                <p>To reset your in-game progress without uninstalling, you can clear the app's data through your device's application settings.</p>
+            </div>
+
+            <!-- 8 -->
+            <div class="section">
+                <div class="section-header">
+                    <div class="section-number" style="background:#00838F33; color:#006064;">8</div>
+                    <h2>Changes to This Policy</h2>
+                </div>
+                <p>We may update this privacy policy from time to time. Any changes will be reflected on this page with an updated effective date. We encourage you to review this page periodically.</p>
+                <p>If we make significant changes that affect how we handle user data, we will provide notice within the game itself.</p>
+            </div>
+
+            <!-- 9 -->
+            <div class="section">
+                <div class="section-header">
+                    <div class="section-number" style="background:#1A237E22; color:#1A237E;">9</div>
+                    <h2>Contact</h2>
+                </div>
+                <p>If you have any questions or concerns about this privacy policy or our practices, please contact us:</p>
+                <div class="highlight-box">
+                    <p><strong>Ahmet ALTUN</strong><br>
+                    Balıkesir, Turkey<br>
+                    Email: <a href="mailto:ahmet.altun60@gmail.com" style="color:var(--brown-primary); text-decoration:none; border-bottom: 1px solid var(--divider);">ahmet.altun60@gmail.com</a></p>
+                </div>
+            </div>
+        </main>
+
+        <footer>
+            <p>
+                Clash Grid &copy; 2026 Ahmet ALTUN. All rights reserved.<br>
+                Tactical Merge-Duel Puzzle Game<br>
+                <a href="https://play.google.com/store/apps/dev?id=9185423346945970364" target="_blank" rel="noopener">Google Play</a>
+            </p>
+        </footer>
+    </div>
+</body>
+</html>
